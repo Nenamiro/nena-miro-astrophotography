@@ -45,3 +45,21 @@ img,video{max-width:100%}
  dl{grid-template-columns:1fr;gap:5px}
  dd{margin:0 0 10px;overflow-wrap:anywhere}
 }
+
+/* v7: harden small-screen hero layout and full-bleed photo */
+@media screen and (max-width:600px){
+ html,body{width:100%;max-width:100%;margin:0;overflow-x:hidden}
+ .hero{box-sizing:border-box;width:100%;max-width:100%;margin:0;min-width:0;min-height:650px;height:auto;background-position:center center;background-size:cover;padding:140px 16px 90px;overflow:hidden}
+ .heroText{display:block;min-width:0;width:100%;max-width:100%;margin:0 auto}
+ .hero h1{font-family:Georgia,serif;font-size:clamp(27px,7.5vw,39px);line-height:1.13;letter-spacing:-.035em;overflow-wrap:anywhere;word-break:normal;max-width:100%;margin:24px auto}
+ .hero p{max-width:100%;font-size:14px;line-height:1.65;overflow-wrap:break-word}
+ .hero .kicker{font-size:10px;letter-spacing:.19em;line-height:1.7}
+ .hero-actions{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
+ .hero-actions .btn{display:block;width:min(100%,235px);max-width:100%;margin:0;padding:14px 10px;font-size:11px;text-align:center}
+ header{box-sizing:border-box;max-width:100%;width:100%;padding:18px 16px;gap:8px}
+ header .logo{min-width:0;max-width:calc(100% - 72px);font-size:clamp(17px,5vw,22px)}
+ header .logo small{font-size:8px;letter-spacing:.12em;overflow-wrap:anywhere}
+ header nav{flex:0 0 auto}
+ #lang{padding:8px 10px}
+ .section,.band,.article,.article-list{max-width:100%}
+}
